@@ -3,7 +3,9 @@
   "minVersion": "0.8",
   "package": "net.awakaxis.awatweaks.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "BlockHelperMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }
