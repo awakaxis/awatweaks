@@ -11,6 +11,7 @@ public class AwaTweaks {
 
     public static final TagKey<Block> C_ORES = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("c", "ores"));
     public static final TagKey<Biome> FREEZE_BIOMES = TagKey.create(Registries.BIOME, id("freeze_biomes"));
+    public static final TagKey<Biome> NO_FREEZE_PRECIPITATION = TagKey.create(Registries.BIOME, id("no_freeze_precipitation"));
 
     public static ResourceLocation id(String path) {
         return ResourceLocation.fromNamespaceAndPath(Constants.ID, path);
