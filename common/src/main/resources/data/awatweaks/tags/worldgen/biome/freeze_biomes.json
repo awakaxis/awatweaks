@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "c:is_snowy",
     "minecraft:frozen_ocean",
     "minecraft:frozen_river",
     "minecraft:frozen_peaks",
