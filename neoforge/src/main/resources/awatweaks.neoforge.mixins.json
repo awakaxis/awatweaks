@@ -4,7 +4,8 @@
   "package": "net.awakaxis.awatweaks.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "BlockHelperMixin"
+    "BlockHelperMixin",
+    "DoorKickerMixin"
   ],
   "injectors": {
     "defaultRequire": 1
