@@ -5,7 +5,9 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "BlockHelperMixin",
-    "DoorKickerMixin"
+    "DoorKickerMixin",
+    "DrillMovementBehaviourMixin",
+    "SawMovementBehaviourMixin"
   ],
   "injectors": {
     "defaultRequire": 1
