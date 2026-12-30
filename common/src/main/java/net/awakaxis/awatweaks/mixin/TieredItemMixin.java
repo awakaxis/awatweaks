@@ -20,7 +20,7 @@ public abstract class TieredItemMixin {
     private Tier tier;
 
     @ModifyReturnValue(method = "isValidRepairItem", at = @At("RETURN"))
-    private boolean awatweaks$repairNetheriteWithDiamond(boolean original, @Local(name = "repair") ItemStack repair) {
+    private boolean awatweaks$repairNetheriteWithDiamond(boolean original, @Local(ordinal = 1, argsOnly = true) ItemStack repair) {
         return (repair.is(Items.DIAMOND) && Arrays.stream(tier.getRepairIngredient().getItems()).anyMatch(itemStack -> itemStack.is(Items.NETHERITE_INGOT))) || original;
     }
 }

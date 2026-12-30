@@ -21,7 +21,7 @@ public abstract class ArmorItemMixin {
     protected Holder<ArmorMaterial> material;
 
     @ModifyReturnValue(method = "isValidRepairItem", at = @At("RETURN"))
-    private boolean awatweaks$repairNetheriteWithDiamond(boolean original, @Local(name = "repair") ItemStack repair) {
+    private boolean awatweaks$repairNetheriteWithDiamond(boolean original, @Local(ordinal = 1, argsOnly = true) ItemStack repair) {
         return (repair.is(Items.DIAMOND) && Arrays.stream(material.value().repairIngredient().get().getItems()).anyMatch(itemStack -> itemStack.is(Items.NETHERITE_INGOT))) || original;
     }
 }
