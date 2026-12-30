@@ -6,11 +6,13 @@
   "compatibilityLevel": "JAVA_18",
   "mixins": [
     "AnvilMenuMixin",
+    "ArmorItemMixin",
     "CreeperMixin",
     "LivingEntityMixin",
     "ServerCommonPacketListenerImplMixin",
     "ServerLevelMixin",
-    "SnowAndFreezeFeatureMixin"
+    "SnowAndFreezeFeatureMixin",
+    "TieredItemMixin"
   ],
   "injectors": {
     "defaultRequire": 1
