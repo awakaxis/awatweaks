@@ -7,10 +7,14 @@
   "mixins": [
     "AnvilMenuMixin",
     "ArmorItemMixin",
+    "ClientboundMerchantOffersPacketMixin",
     "CreeperMixin",
     "LivingEntityMixin",
+    "MerchantMixin",
+    "MerchantResultSlotMixin",
     "ServerCommonPacketListenerImplMixin",
     "ServerLevelMixin",
+    "ServerPlayerMixin",
     "SnowAndFreezeFeatureMixin",
     "TieredItemMixin"
   ],
